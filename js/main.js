@@ -4,7 +4,7 @@
 
   /* ---- Site config: EDIT THESE ---- */
   var SITE = {
-    email: 'hello@digitalcreativegroup.com', // TODO: your real public email
+    email: 'digitalcreativegroup@yahoo.com', // TODO: your real public email
   };
 
   var RTL = ['fa', 'ar'];
@@ -36,7 +36,7 @@
     p6: { category: 'ai',    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1100&q=80' }
   };
   var TEAM_IMAGES = {
-    henry: 'https://i.pravatar.cc/600?img=12',
+    henry: 'https://i2.wp.com/ui-avatars.com/api//Henry%20Talebi/600?ssl=1',
     member2: 'https://i.pravatar.cc/600?img=33',
     member3: 'https://i.pravatar.cc/600?img=5',
     member4: 'https://i.pravatar.cc/600?img=15'
