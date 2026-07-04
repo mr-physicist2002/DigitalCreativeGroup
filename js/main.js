@@ -37,9 +37,9 @@
   };
   var TEAM_IMAGES = {
     henry: 'https://i2.wp.com/ui-avatars.com/api//Henry%20Talebi/600?ssl=1',
-    member2: 'https://i.pravatar.cc/600?img=33',
-    member3: 'https://i.pravatar.cc/600?img=5',
-    member4: 'https://i.pravatar.cc/600?img=15'
+    member2: 'https://i2.wp.com/ui-avatars.com/api//Amir%20Catanic/600?ssl=1',
+    member3: 'https://i2.wp.com/ui-avatars.com/api//Yasaman%20Jahani/600?ssl=1',
+    member4: 'https://i2.wp.com/ui-avatars.com/api//James%20Smith/600?ssl=1'
   };
   var FILTER_ORDER = ['all', 'web', 'ai', 'apps', 'media', 'web3'];
 
