@@ -60,9 +60,9 @@ window.I18N = {
       subtitle: "A tight, senior team of strategists, engineers, and creators.", founderBadge: "Founder",
       members: [
         { id: "henry", name: "Henry Talebi", role: "CEO & Chairman", bio: "Founder of Digital Creative Group, leading vision, strategy, and the agency's AI-first direction." },
-        { id: "member2", name: "Team Member", role: "Head of Engineering", bio: "Leads web, app, and automation engineering across every client build." },
-        { id: "member3", name: "Team Member", role: "Creative Director", bio: "Owns brand, design, and the studio's signature visual and motion language." },
-        { id: "member4", name: "Team Member", role: "Head of AI", bio: "Designs the agents, bots, and automation systems that power our clients." }
+        { id: "member2", name: "Amir Catanic", role: "CFO", bio: "Leads web, app, and automation engineering across every client build." },
+        { id: "member3", name: "Yasaman Dehghani", role: "Creative Director", bio: "Owns brand, design, and the studio's signature visual and motion language." },
+        { id: "member4", name: "James R. Smith", role: "Head of AI", bio: "Designs the agents, bots, and automation systems that power our clients." }
       ]
     },
     contact: {
