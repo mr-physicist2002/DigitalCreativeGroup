@@ -23,17 +23,17 @@
     camera: '<path d="M3 8a2 2 0 0 1 2-2h2l1.5-2h7L19 6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/><circle cx="12" cy="12.5" r="3.5"/>',
     cube: '<path d="M12 2l9 5v10l-9 5-9-5V7l9-5z"/><path d="M12 2v20M3 7l9 5 9-5"/>'
   };
-  var SERVICE_ICONS = { web: 'globe', ai: 'spark', apps: 'device', content: 'pen', brand: 'diamond', docs: 'book', research: 'chart', campaigns: 'target', media: 'camera', web3: 'cube' };
+  var SERVICE_ICONS = { web: 'globe', automation: 'spark', apps: 'device', content: 'pen', brand: 'diamond', docs: 'book', research: 'chart', campaigns: 'target', media: 'camera', web3: 'cube' };
   var POINT_ICONS = ['target', 'spark', 'diamond', 'globe'];
 
   // Replace these image URLs and add entries as you get real projects / photos.
   var PROJECT_META = {
     p1: { category: 'web',   image: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1100&q=80' },
-    p2: { category: 'ai',    image: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1100&q=80' },
+    p2: { category: 'automation', image: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1100&q=80' },
     p3: { category: 'apps',  image: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1100&q=80' },
     p4: { category: 'web3',  image: 'https://images.unsplash.com/photo-1640340434855-6084b1f4901c?auto=format&fit=crop&w=1100&q=80' },
     p5: { category: 'media', image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1100&q=80' },
-    p6: { category: 'ai',    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1100&q=80' }
+    p6: { category: 'automation', image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1100&q=80' }
   };
   var TEAM_IMAGES = {
     henry: 'https://i2.wp.com/ui-avatars.com/api//Henry%20Talebi/600?ssl=1',
@@ -41,7 +41,7 @@
     member3: 'https://i2.wp.com/ui-avatars.com/api//Yasaman%20Jahani/600?ssl=1',
     member4: 'https://i2.wp.com/ui-avatars.com/api//James%20Smith/600?ssl=1'
   };
-  var FILTER_ORDER = ['all', 'web', 'ai', 'apps', 'media', 'web3'];
+  var FILTER_ORDER = ['all', 'web', 'automation', 'apps', 'media', 'web3'];
 
   /* ---- Helpers ---- */
   var $ = function (s, c) { return (c || document).querySelector(s); };
